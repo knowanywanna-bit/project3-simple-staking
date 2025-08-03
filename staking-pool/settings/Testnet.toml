@@ -1,0 +1,8 @@
+[network]
+name = "testnet"
+node_rpc_address = "https://api.testnet.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "antenna happy awesome lobster crumble point cash debate bar mimic that outer circle welcome shop lawsuit amazing borrow sadness broom physical modify domain hard"
+# Address: ST7JMZZHQ5PF801PRVVETWPH335EKN5JY0DN6X6N
